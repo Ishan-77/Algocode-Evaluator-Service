@@ -20,6 +20,8 @@
     "typescript": "^6.0.2"
   },
   "dependencies": {
+    "@bull-board/api": "^8.6.1",
+    "@bull-board/express": "^8.6.1",
     "@types/ioredis": "^4.28.10",
     "bullmq": "^5.71.1",
     "concurrently": "^9.2.1",
