@@ -8,6 +8,9 @@ import bullBoard from "./config/bullBoard.js";
 
 const app = express();
 
+app.use(express.json()); // added this to see req body content 
+app.use(express.urlencoded({ extended: true }));
+
 
 app.use('/api',apiRouter)
 
@@ -36,7 +39,6 @@ app.listen(serverConfig.PORT,()=> {
     
     
 })
-
 
 
 
