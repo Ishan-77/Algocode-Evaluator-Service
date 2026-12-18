@@ -7,7 +7,7 @@ export function  addSubmission(req:Request,res:Response) {
 
     console.log("SUBMISSION DTO",submissionDTO);
 
-    // validate using ZOD
+    // todos validate using ZOD
 
     return res.status(201).json({
         success:true,
